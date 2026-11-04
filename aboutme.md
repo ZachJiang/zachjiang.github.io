@@ -85,3 +85,22 @@ Research, product work, and competition projects. Several of the robotics projec
 - **HKUST · B.Eng. in Mechanical Engineering.** Founded the HKUST RoboMaster Team and co-developed HKUSTwheels and the **Smart Soft End Effector**, a flexible robotic gripper that received the [2017 ASM Technology Award Gold Award](https://seng.hkust.edu.hk/news/20170807/final-year-project-robotic-gripper-recognized-asm-technology-award-2017).
 
 [Full publication list on Google Scholar](https://scholar.google.com/citations?user=nvzF-RMAAAAJ)
+
+
+<style>
+body, .navbar, .intro-header .page-heading {font-family: "Segoe UI", Arial, sans-serif; color:#252b33}
+.intro-header .page-heading h1 {font-size:2.25rem; font-weight:600; letter-spacing:-.025em}
+.intro-header .page-heading .page-subheading {font-size:1rem; font-weight:400; color:#58636e}
+.zj-intro {display:flex;align-items:center;gap:2rem;padding:0;margin:0 0 2.4rem;background:none;color:inherit;border-radius:0}
+.zj-intro div {flex:1}
+.zj-intro img {width:110px;height:110px;object-fit:cover;border:0;border-radius:50%}
+.zj-intro h2 {font-size:1.25rem;font-weight:600;margin:0 0 .5rem}
+.zj-intro p {margin:.4rem 0;line-height:1.65}
+.zj-intro a,.zj-links a {color:#235d83}
+.zj-work {display:grid;grid-template-columns:minmax(0,235px) minmax(0,1fr);gap:1.5rem;align-items:center;padding:1.3rem 0;border-bottom:1px solid #e8e8e8}
+.zj-media {overflow:hidden;background:#f4f4f4;border-radius:2px}
+.zj-copy h3 {font-size:1.05rem;font-weight:600;margin:.2rem 0 .45rem;line-height:1.35}
+.zj-copy p {margin:.3rem 0;font-size:.9rem;line-height:1.55}
+.zj-copy .zj-tag {font-size:.72rem;font-weight:500;color:#66717b;letter-spacing:.02em}
+@media(max-width:600px){.zj-work{grid-template-columns:1fr;gap:.7rem}.zj-intro{gap:1rem;align-items:flex-start}.zj-intro img{width:76px;height:76px}}
+</style>
