@@ -63,6 +63,14 @@ Research, product work, and competition projects. Several of the robotics projec
     <div class="zj-copy"><p class="zj-tag">2019 · IEEE/RSJ IROS</p><h3>Dynamic Flex-and-Flip</h3><p>A soft gripper bends and releases flexible linear objects to obtain a secure pinch grasp.</p><p class="zj-links"><a href="https://drive.google.com/file/d/1a20tH0woEcDpF48ZbNs7ktDp6As-niw0/view">Watch demo</a> · <a href="https://github.com/JS-RML/flexflip">Project</a> · <a href="https://arxiv.org/abs/2304.00442">Paper</a></p></div>
   </article>
   <article class="zj-work">
+    <div class="zj-media"><a href="https://hkust.edu.hk/news/turning-joke-award-winning-innovation"><img src="https://hkust.edu.hk/sites/default/files/hkust-news-images/news_img_1820888-%E8%A4%87%E8%A3%BD.jpg" alt="HKUST coverage of the Smart Soft End Effector project" loading="lazy"></a></div>
+    <div class="zj-copy"><p class="zj-tag">2017 · HKUST · ASM GOLD AWARD</p><h3>Smart Soft End Effector</h3><p>I co-developed a flexible robotic gripper as part of my final-year project at HKUST. The team won the HKUST President’s Cup and went on to receive the 2017 ASM Technology Award Gold Award.</p><p class="zj-links"><a href="https://seng.hkust.edu.hk/news/20170807/final-year-project-robotic-gripper-recognized-asm-technology-award-2017">Award announcement</a> · <a href="https://hkust.edu.hk/news/turning-joke-award-winning-innovation">Project story and photos</a></p></div>
+  </article>
+  <article class="zj-work">
+    <div class="zj-media"><iframe src="https://www.youtube-nocookie.com/embed/oONdAyDv-Pk" title="HKUST RoboMaster 2018 mechanism test" loading="lazy" allowfullscreen></iframe></div>
+    <div class="zj-copy"><p class="zj-tag">HKUST · STUDENT ROBOTICS</p><h3>HKUST RoboMaster Team · ENTERPRIZE</h3><p>I founded the HKUST RoboMaster Team, ENTERPRIZE. The team designs and builds competition robots and represents HKUST in RoboMaster. This clip shows a first-generation mechanism test documented by the team’s 2018 captain.</p><p class="zj-links"><a href="https://join.hkustenterprize.com/">Team and robot archive</a> · <a href="https://www.facebook.com/RoboMasterHKUST">Team Facebook</a> · <a href="https://www.antaresz.com/home/extracurricular-activities/robomaster-2018">2018 test footage</a></p></div>
+  </article>
+  <article class="zj-work">
     <div class="zj-media"><a href="https://hkust.edu.hk/news/hkust-wins-silver-cybathlon-worlds-first-olympics-bionic-athletes"><img src="https://hkust.edu.hk/sites/default/files/hkust-news-images/news_img_3_6.jpg" alt="Carol Ng Cho-yu driving HKUSTwheels at Cybathlon" loading="lazy"></a></div>
     <div class="zj-copy"><p class="zj-tag">2016 · CYBATHLON SILVER</p><h3>HKUSTwheels</h3><p>I was one of seven students who developed this stair-climbing powered wheelchair. With pilot Carol Ng Cho-yu, the team took silver in the powered wheelchair race at the first Cybathlon in Zurich.</p><p class="zj-links"><a href="https://hkust.edu.hk/news/hkust-wins-silver-cybathlon-worlds-first-olympics-bionic-athletes">HKUST report and photos</a> · Photo by Alessandro Della Bella / ETH Zurich</p></div>
   </article>
@@ -74,6 +82,6 @@ Research, product work, and competition projects. Several of the robotics projec
 - **Mondo Robotics · Robotic Manipulation Engineer.** Co-authored DiT4DiT, which demonstrates tabletop manipulation and whole-body humanoid control.
 - **Huawei 2012 Laboratories · Researcher.** Contributed to AI-assisted composition for the HUAWEI Pura 80 series.
 - **HKUST Robotics Institute · Ph.D. in Mechanical Engineering, 2022.** Studied dexterous manipulation of thin deformable objects and its application to origami folding. See the [HKUST Robotic Manipulation research page](https://ri.hkust.edu.hk/research/robotic-manipulation).
-- **HKUST · B.Eng. in Mechanical Engineering.** Co-developed HKUSTwheels and the **Smart Soft End Effector**, a flexible robotic gripper that received the [2017 ASM Technology Award Gold Award](https://seng.hkust.edu.hk/news/20170807/final-year-project-robotic-gripper-recognized-asm-technology-award-2017).
+- **HKUST · B.Eng. in Mechanical Engineering.** Founded the HKUST RoboMaster Team and co-developed HKUSTwheels and the **Smart Soft End Effector**, a flexible robotic gripper that received the [2017 ASM Technology Award Gold Award](https://seng.hkust.edu.hk/news/20170807/final-year-project-robotic-gripper-recognized-asm-technology-award-2017).
 
 [Full publication list on Google Scholar](https://scholar.google.com/citations?user=nvzF-RMAAAAJ)
