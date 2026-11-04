@@ -36,7 +36,7 @@ Research, product work, and competition projects. Several of the robotics projec
   </article>
   <article class="zj-work">
     <div class="zj-media"><video controls playsinline preload="metadata" aria-label="Huawei AI-assisted composition" src="https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/phones/pura80-ultra/video/design/design-camera-ai-video.mp4"></video></div>
-    <div class="zj-copy"><p class="zj-tag">2025 · HUAWEI 2012 LABORATORIES</p><h3>Pura 80 AI-assisted composition</h3><p>Contributed to a camera feature that analyzes the viewfinder, recommends framing, and can switch focal lengths. This is Huawei’s official product demo.</p><p class="zj-links"><a href="https://consumer.huawei.com/cn/phones/pura80-ultra/">Product</a> · <a href="https://consumer.huawei.com/cn/support/content/zh-cn16073539/">Feature guide</a></p></div>
+    <div class="zj-copy"><p class="zj-tag">2025 · HUAWEI 2012 LABORATORIES</p><h3>Pura 80 AI-assisted composition</h3><p>Led the development of AI-assisted composition for the HUAWEI Pura 80 series. The feature analyzes the viewfinder, recommends framing, and can switch focal lengths. This is Huawei’s official product demo.</p><p class="zj-links"><a href="https://consumer.huawei.com/cn/phones/pura80-ultra/">Product</a> · <a href="https://consumer.huawei.com/cn/support/content/zh-cn16073539/">Feature guide</a></p></div>
   </article>
   <article class="zj-work">
     <div class="zj-media"><iframe src="https://www.youtube-nocookie.com/embed/ZkQhlO6V6PA" title="LTDOM demonstration" loading="lazy" allowfullscreen></iframe></div>
@@ -80,7 +80,7 @@ Research, product work, and competition projects. Several of the robotics projec
 
 - **MimicVerse · Founder & CEO.** I founded and lead [MimicVerse](https://mimicverse.ai/), bringing my background in dexterous manipulation and robot learning into building a robotics company.
 - **Mondo Robotics · Robotic Manipulation Engineer.** Co-authored DiT4DiT, which demonstrates tabletop manipulation and whole-body humanoid control.
-- **Huawei 2012 Laboratories · Researcher.** Contributed to AI-assisted composition for the HUAWEI Pura 80 series.
+- **Huawei 2012 Laboratories · Researcher.** Led the development of AI-assisted composition for the HUAWEI Pura 80 series.
 - **HKUST Robotics Institute · Ph.D. in Mechanical Engineering, 2022.** Studied dexterous manipulation of thin deformable objects and its application to origami folding. See the [HKUST Robotic Manipulation research page](https://ri.hkust.edu.hk/research/robotic-manipulation).
 - **HKUST · B.Eng. in Mechanical Engineering.** Founded the HKUST RoboMaster Team and co-developed HKUSTwheels and the **Smart Soft End Effector**, a flexible robotic gripper that received the [2017 ASM Technology Award Gold Award](https://seng.hkust.edu.hk/news/20170807/final-year-project-robotic-gripper-recognized-asm-technology-award-2017).
 
