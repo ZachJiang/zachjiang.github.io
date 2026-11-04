@@ -5,89 +5,75 @@ subtitle: Founder & CEO of MimicVerse · Robotics researcher and engineer
 ---
 
 <style>
-.zj-hero { display:flex; align-items:center; flex-wrap:wrap; gap:1.4rem; padding:clamp(1.4rem,4vw,3rem); border-radius:18px; background:#101d30; color:#f3f7ff; margin:1rem 0 2.5rem; }
-.zj-hero img { width:108px; height:108px; object-fit:cover; border-radius:50%; border:3px solid #a7e7df; }
-.zj-hero div { flex:1 1 250px; }
-.zj-hero p { margin:.5rem 0; }
-.zj-hero a { color:#a7e7df; text-decoration:underline; }
-.zj-hero strong { font-size:1.35em; }
-.zj-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr)); gap:1rem; margin:1.4rem 0 2.5rem; }
-.zj-card { border:1px solid #cbd5e1; border-radius:14px; overflow:hidden; }
-.zj-card video,.zj-card iframe,.zj-card img { display:block; width:100%; aspect-ratio:16/9; object-fit:contain; background:#101d30; margin:0; }
-.zj-card figcaption { padding:1rem; font-size:.9em; }
-.zj-card figcaption a { text-decoration:underline; }
+.zj-intro {display:grid;grid-template-columns:1fr auto;align-items:center;gap:1.5rem;padding:clamp(1.2rem,4vw,2.6rem);margin:1rem 0 2.8rem;background:#101d30;color:#f3f7ff;border-radius:16px}
+.zj-intro img {width:105px;height:105px;object-fit:cover;border-radius:50%;border:2px solid #b5eee5}
+.zj-intro h2 {font-size:clamp(1.45rem,4vw,2.2rem);margin:.4rem 0}
+.zj-intro p {margin:.45rem 0}
+.zj-intro a {color:#b5eee5;text-decoration:underline}
+.zj-work {display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:1.35rem;align-items:center;padding:1.25rem 0;border-bottom:1px solid #cbd5e1}
+.zj-media {overflow:hidden;border-radius:10px;background:#101d30}
+.zj-media video,.zj-media iframe,.zj-media img {display:block;width:100%;aspect-ratio:16/9;object-fit:contain;border:0;margin:0}
+.zj-copy h3 {font-size:1.19rem;margin:.25rem 0 .35rem;line-height:1.3}
+.zj-copy p {margin:.3rem 0;font-size:.93em;line-height:1.48}
+.zj-copy .zj-tag {font-size:.67em;font-weight:700;letter-spacing:.09em;color:#456675}
+.zj-links a {text-decoration:underline}
+@media (max-width:600px) {.zj-work {grid-template-columns:1fr;gap:.7rem}.zj-intro {grid-template-columns:1fr}.zj-intro img {grid-row:1;width:80px;height:80px}}
 </style>
 
-<section class="zj-hero" aria-label="Introduction">
-  <img src="https://github.com/ZachJiang.png?size=256" alt="Zachary Chunli Jiang's GitHub profile photo" width="108" height="108">
-  <div>
-    <p><strong>Building MimicVerse</strong></p>
-    <p>I’m the founder and CEO of MimicVerse. My background is in robotic manipulation, from studying how soft hands handle paper to co-authoring work on vision-based control for humanoid robots.</p>
-    <p><a href="https://mimicverse.ai/">MimicVerse</a> · <a href="https://scholar.google.com/citations?user=nvzF-RMAAAAJ">Google Scholar</a> · <a href="https://github.com/ZachJiang">GitHub</a> · <a href="https://www.linkedin.com/in/zachary-chunli-jiang-93418582/">LinkedIn</a></p>
-  </div>
+<section class="zj-intro" aria-label="Introduction">
+  <div><p>ROBOTICS · MANIPULATION · ROBOT LEARNING</p><h2>Building MimicVerse</h2><p>I’m the founder and CEO of MimicVerse. My work spans dexterous manipulation, multisensory robot hands, and vision-based control for humanoid robots.</p><p><a href="https://mimicverse.ai/">MimicVerse</a> · <a href="https://scholar.google.com/citations?user=nvzF-RMAAAAJ">Google Scholar</a> · <a href="https://github.com/ZachJiang">GitHub</a> · <a href="https://www.linkedin.com/in/zachary-chunli-jiang-93418582/">LinkedIn</a></p></div>
+  <img src="https://github.com/ZachJiang.png?size=256" alt="Zachary Chunli Jiang" width="105" height="105">
 </section>
 
-## Robotics in action
+## Selected work
 
-<div class="zj-grid">
-  <figure class="zj-card">
-    <video controls playsinline preload="metadata" aria-label="DiT4DiT humanoid shelf organization demo" src="https://dit4dit.github.io/media/videos/shelf_organization.mp4"></video>
-    <figcaption><strong>DiT4DiT · Humanoid shelf organization</strong><br>A real-time whole-body manipulation demonstration. <a href="https://dit4dit.github.io/">Project and more demos</a></figcaption>
-  </figure>
-  <figure class="zj-card">
-    <a href="https://robotll.github.io/Flipbot/"><img src="https://robotll.github.io/Flipbot/1.gif" alt="Flipbot uses a robotic hand to flip through a book" loading="lazy"></a>
-    <figcaption><strong>Flipbot · Continuous page flipping</strong><br>A robot combines external observations and feedback from its own motion to turn successive pages. <a href="https://robotll.github.io/Flipbot/">Project and demos</a></figcaption>
-  </figure>
-  <figure class="zj-card">
-    <iframe src="https://www.youtube-nocookie.com/embed/ZkQhlO6V6PA" title="LTDOM project demonstration" loading="lazy" style="border:0" allowfullscreen></iframe>
-    <figcaption><strong>LTDOM · Thin deformable object manipulation</strong><br>A soft hand combines sensing modalities to handle thin, flexible objects. <a href="https://robotll.github.io/LTDOM/">Project and more demos</a></figcaption>
-  </figure>
-</div>
+Research, product work, and competition projects. Several of the robotics projects were developed with [Chao Zhao](https://robotll.github.io/czhao/) and colleagues.
 
-## Experience
+<section aria-label="Selected projects">
+  <article class="zj-work">
+    <div class="zj-media"><video controls playsinline preload="metadata" aria-label="DiT4DiT shelf organization" src="https://dit4dit.github.io/media/videos/shelf_organization.mp4"></video></div>
+    <div class="zj-copy"><p class="zj-tag">2026 · MONDO ROBOTICS</p><h3>DiT4DiT</h3><p>Co-authored a vision-action model that predicts video and robot actions for tabletop and whole-body manipulation. The demo shows a humanoid organizing a shelf.</p><p class="zj-links"><a href="https://dit4dit.github.io/">Project and videos</a> · <a href="https://arxiv.org/abs/2603.10448">Preprint</a></p></div>
+  </article>
+  <article class="zj-work">
+    <div class="zj-media"><video controls playsinline preload="metadata" aria-label="Huawei AI-assisted composition" src="https://consumer.huawei.com/content/dam/huawei-cbg-site/cn/mkt/pdp/phones/pura80-ultra/video/design/design-camera-ai-video.mp4"></video></div>
+    <div class="zj-copy"><p class="zj-tag">2025 · HUAWEI 2012 LABORATORIES</p><h3>Pura 80 AI-assisted composition</h3><p>Contributed to a camera feature that analyzes the viewfinder, recommends framing, and can switch focal lengths. This is Huawei’s official product demo.</p><p class="zj-links"><a href="https://consumer.huawei.com/cn/phones/pura80-ultra/">Product</a> · <a href="https://consumer.huawei.com/cn/support/content/zh-cn16073539/">Feature guide</a></p></div>
+  </article>
+  <article class="zj-work">
+    <div class="zj-media"><iframe src="https://www.youtube-nocookie.com/embed/ZkQhlO6V6PA" title="LTDOM demonstration" loading="lazy" allowfullscreen></iframe></div>
+    <div class="zj-copy"><p class="zj-tag">2025 · IEEE T-RO · EQUAL CONTRIBUTION</p><h3>LTDOM</h3><p>A multisensory soft hand manipulates thin, deformable objects. Chao Zhao, Chunli Jiang, and Lifan Luo contributed equally.</p><p class="zj-links"><a href="https://robotll.github.io/LTDOM/">Project and videos</a> · <a href="https://arxiv.org/abs/2411.13952">Paper</a></p></div>
+  </article>
+  <article class="zj-work">
+    <div class="zj-media"><video controls playsinline preload="metadata" aria-label="MrChaos tangram assembly" src="https://github.com/RobotLL/MasterRulesFromChaos/assets/32490390/836f0c4c-c94e-41c1-a4fd-d83f74bfa69f"></video></div>
+    <div class="zj-copy"><p class="zj-tag">2025 · IEEE ICRA · EQUAL CONTRIBUTION</p><h3>Master Rules from Chaos</h3><p>A robot reasons, plans, and interacts with scattered tangram pieces to assemble a target. Chao Zhao and Chunli Jiang contributed equally.</p><p class="zj-links"><a href="https://robotll.github.io/MasterRulesFromChaos/">Project and video</a></p></div>
+  </article>
+  <article class="zj-work">
+    <div class="zj-media"><a href="https://robotll.github.io/Flipbot/"><img src="https://robotll.github.io/Flipbot/1.gif" alt="Flipbot turning pages in a book" loading="lazy"></a></div>
+    <div class="zj-copy"><p class="zj-tag">2023 · IEEE ICRA · EQUAL CONTRIBUTION</p><h3>Flipbot</h3><p>A robot flips successive pages by combining external observations with feedback from its own motion. Chao Zhao and Chunli Jiang contributed equally.</p><p class="zj-links"><a href="https://robotll.github.io/Flipbot/">Animated demos</a> · <a href="https://arxiv.org/abs/2304.02253">Paper</a></p></div>
+  </article>
+  <article class="zj-work">
+    <div class="zj-media"><video controls playsinline preload="metadata" aria-label="ERRA robot manipulation" src="https://user-images.githubusercontent.com/32490390/229057136-3816827f-0811-482a-843a-bb01a0c45937.mp4"></video></div>
+    <div class="zj-copy"><p class="zj-tag">2023 · IEEE RA-L</p><h3>ERRA</h3><p>An embodied reasoning architecture links language instructions to multi-step robot manipulation.</p><p class="zj-links"><a href="https://robotll.github.io/ERRA/">Project and video</a> · <a href="https://arxiv.org/abs/2304.02251">Paper</a></p></div>
+  </article>
+  <article class="zj-work">
+    <div class="zj-media"><a href="https://robotll.github.io/LearnfromIntents/"><img src="https://robotll.github.io/LearnfromIntents/1.gif" alt="Robot grasping objects in clutter" loading="lazy"></a></div>
+    <div class="zj-copy"><p class="zj-tag">2023 · IEEE RA-L</p><h3>Learn to Grasp via Intention Discovery</h3><p>A learning approach to grasping target objects in challenging clutter.</p><p class="zj-links"><a href="https://robotll.github.io/LearnfromIntents/">Animated demos</a> · <a href="https://arxiv.org/abs/2304.02252">Paper</a></p></div>
+  </article>
+  <article class="zj-work">
+    <div class="zj-media"><a href="https://drive.google.com/file/d/1a20tH0woEcDpF48ZbNs7ktDp6As-niw0/view"><img src="https://github.com/HKUST-RML/flexflip/raw/master/pictures/flexflip_gif.gif" alt="Flex-and-flip manipulation preview" loading="lazy"></a></div>
+    <div class="zj-copy"><p class="zj-tag">2019 · IEEE/RSJ IROS</p><h3>Dynamic Flex-and-Flip</h3><p>A soft gripper bends and releases flexible linear objects to obtain a secure pinch grasp.</p><p class="zj-links"><a href="https://drive.google.com/file/d/1a20tH0woEcDpF48ZbNs7ktDp6As-niw0/view">Watch demo</a> · <a href="https://github.com/JS-RML/flexflip">Project</a> · <a href="https://arxiv.org/abs/2304.00442">Paper</a></p></div>
+  </article>
+  <article class="zj-work">
+    <div class="zj-media"><a href="https://hkust.edu.hk/news/hkust-wins-silver-cybathlon-worlds-first-olympics-bionic-athletes"><img src="https://hkust.edu.hk/sites/default/files/hkust-news-images/news_img_3_6.jpg" alt="Carol Ng Cho-yu driving HKUSTwheels at Cybathlon" loading="lazy"></a></div>
+    <div class="zj-copy"><p class="zj-tag">2016 · CYBATHLON SILVER</p><h3>HKUSTwheels</h3><p>I was one of seven students who developed this stair-climbing powered wheelchair. With pilot Carol Ng Cho-yu, the team took silver in the powered wheelchair race at the first Cybathlon in Zurich.</p><p class="zj-links"><a href="https://hkust.edu.hk/news/hkust-wins-silver-cybathlon-worlds-first-olympics-bionic-athletes">HKUST report and photos</a> · Photo by Alessandro Della Bella / ETH Zurich</p></div>
+  </article>
+</section>
 
-### MimicVerse · Founder & CEO
+## Experience and education
 
-I founded and lead [MimicVerse](https://mimicverse.ai/), bringing my background in dexterous manipulation and robot learning into building a robotics company.
+- **MimicVerse · Founder & CEO.** I founded and lead [MimicVerse](https://mimicverse.ai/), bringing my background in dexterous manipulation and robot learning into building a robotics company.
+- **Mondo Robotics · Robotic Manipulation Engineer.** Co-authored DiT4DiT, which demonstrates tabletop manipulation and whole-body humanoid control.
+- **Huawei 2012 Laboratories · Researcher.** Contributed to AI-assisted composition for the HUAWEI Pura 80 series.
+- **HKUST Robotics Institute · Ph.D. in Mechanical Engineering, 2022.** Studied dexterous manipulation of thin deformable objects and its application to origami folding. See the [HKUST Robotic Manipulation research page](https://ri.hkust.edu.hk/research/robotic-manipulation).
+- **HKUST · B.Eng. in Mechanical Engineering.** Co-developed HKUSTwheels and the **Smart Soft End Effector**, a flexible robotic gripper that received the [2017 ASM Technology Award Gold Award](https://seng.hkust.edu.hk/news/20170807/final-year-project-robotic-gripper-recognized-asm-technology-award-2017).
 
-### Mondo Robotics · Robotic Manipulation Engineer
-
-At Mondo Robotics, I worked in robotic manipulation and co-authored [DiT4DiT](https://dit4dit.github.io/). The project combines video generation with robot action prediction and demonstrates both tabletop manipulation and whole-body humanoid control. The project page includes demos of shelf organization, chair relocation, and assembly tasks.
-
-### Huawei 2012 Laboratories · Researcher
-
-As a researcher at Huawei’s 2012 Laboratories, I contributed to **AI-assisted composition for the HUAWEI Pura 80 series**. The camera feature analyzes the viewfinder, recommends framing, and can switch focal lengths to help users compose a shot. [Huawei product announcement](https://www.huawei.com/cn/news/2025/5/pura80) · [Feature guide](https://consumer.huawei.com/cn/support/content/zh-cn16073539/)
-
-## Education
-
-### HKUST Robotics Institute · Ph.D. in Mechanical Engineering, 2022
-
-My [doctoral research](https://calendar.hkust.edu.hk/events/phd-mechanical-engineering-dexterous-robotic-manipulation-deformable-thin-objects-and-its) focused on dexterous robotic manipulation of thin deformable objects and its application to origami folding. A recurring problem was how a robot could use contact and sensing to control materials that bend and change shape during a task. The [HKUST Robotics Institute’s Robotic Manipulation research page](https://ri.hkust.edu.hk/research/robotic-manipulation) features related work on flex-and-flip manipulation, paper flipping, and grasping in clutter.
-
-### HKUST · B.Eng. in Mechanical Engineering
-
-For my final-year project, I co-developed **Smart Soft End Effector**, a flexible robotic gripper. Our team won the [2017 ASM Technology Award Gold Award](https://seng.hkust.edu.hk/news/20170807/final-year-project-robotic-gripper-recognized-asm-technology-award-2017).
-
-### HKUSTwheels · Cybathlon silver medal, 2016
-
-I was one of seven HKUST students who developed **HKUSTwheels**, a powered wheelchair with a belt system for climbing stairs and crossing uneven terrain. With pilot Carol Ng Cho-yu, the team won silver in the powered wheelchair race at the inaugural Cybathlon in Zurich. [HKUST competition report](https://hkust.edu.hk/news/hkust-wins-silver-cybathlon-worlds-first-olympics-bionic-athletes)
-
-## Research collaborations with Chao Zhao
-
-I collaborated with [Chao Zhao](https://robotll.github.io/czhao/) and colleagues on how robots sense, plan, and act in manipulation tasks. The project pages provide papers, demonstrations, and code where available.
-
-- **[LTDOM](https://robotll.github.io/LTDOM/)** · IEEE Transactions on Robotics, 2025. A multisensory soft hand for manipulating thin deformable objects. Chao Zhao, Chunli Jiang, and Lifan Luo contributed equally.
-- **[Master Rules from Chaos (MrChaos)](https://robotll.github.io/MasterRulesFromChaos/)** · IEEE ICRA, 2025. A robot learns to reason and plan how to assemble tangrams from scattered pieces. Chao Zhao and Chunli Jiang contributed equally.
-- **[ERRA](https://robotll.github.io/ERRA/)** · IEEE Robotics and Automation Letters, 2023. An architecture that links language instructions to multi-step robot manipulation.
-- **[Flipbot](https://robotll.github.io/Flipbot/)** · IEEE ICRA, 2023. Continuous paper flipping using visual and proprioceptive feedback. Chao Zhao and Chunli Jiang contributed equally.
-- **[Learn to Grasp via Intention Discovery](https://robotll.github.io/LearnfromIntents/)** · IEEE Robotics and Automation Letters, 2023. A learning approach to grasping target objects in challenging clutter.
-
-## Selected publications
-
-- **[DiT4DiT: Jointly Modeling Video Dynamics and Actions for Generalizable Robot Control](https://arxiv.org/abs/2603.10448)** — arXiv preprint, 2026.
-- **[Learning Thin Deformable Object Manipulation with a Multi-Sensory Integrated Soft Hand](https://arxiv.org/abs/2411.13952)** (LTDOM) — IEEE Transactions on Robotics, 2025.
-- **[Flipbot: Learning Continuous Paper Flipping via Coarse-to-Fine Exteroceptive-Proprioceptive Exploration](https://robotll.github.io/Flipbot/)** — IEEE ICRA, 2023.
-- **[ERRA: An Embodied Representation and Reasoning Architecture for Long-Horizon Language-Conditioned Manipulation Tasks](https://arxiv.org/abs/2304.02251)** — IEEE Robotics and Automation Letters, 2023.
-- **[Dynamic Flex-and-Flip Manipulation of Deformable Linear Objects](https://arxiv.org/abs/2304.00442)** — IEEE/RSJ IROS, 2019.
-
-[More on Google Scholar](https://scholar.google.com/citations?user=nvzF-RMAAAAJ)
+[Full publication list on Google Scholar](https://scholar.google.com/citations?user=nvzF-RMAAAAJ)
