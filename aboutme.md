@@ -51,7 +51,9 @@ h2 {font-size:21px;line-height:1.35;letter-spacing:-.45px;font-weight:600;margin
 .visitors {margin-top:48px;padding:30px 0 20px;border-top:1px solid var(--line);text-align:center}
 .visitors h2 {font-size:17px;margin-bottom:8px}
 .visitors p {font-size:12px;color:var(--muted)}
-.visitor-map {width:250px;min-height:125px;margin:20px auto 16px}
+.visitor-map {width:250px;min-height:125px;margin:20px auto 16px;text-align:left;filter:grayscale(1)}
+.visitor-map > span {position:relative;display:block!important;margin-right:0!important}
+.visitor-map img {left:0}
 footer {display:flex;justify-content:space-between;gap:20px;padding:22px 0 35px;font-size:12px;color:var(--muted)}
 @media(max-width:680px) {.shell{padding:0 22px}.top-nav{padding-top:24px;justify-content:flex-start;gap:22px}.profile{grid-template-columns:minmax(0,1fr) 76px;gap:20px;padding:35px 0}h1{font-size:29px;letter-spacing:-.9px}.profile img{width:76px;height:76px}.role{font-size:14px}.bio,.profile-links{grid-column:1/-1}.zj-work{grid-template-columns:1fr;gap:16px;padding:24px 0}.zj-media{max-width:440px;width:100%}.zj-copy h3{font-size:18px}.experience article{grid-template-columns:1fr;gap:5px}.profile{align-items:start}.profile-text{grid-column:1}.profile img{grid-column:2;grid-row:1}.profile .bio{font-size:14px}.profile{position:relative}.profile-text{grid-column:1/-1}.profile-text h1,.profile-text .role{padding-right:90px}.profile img{position:absolute;right:0;top:35px}footer{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important}}
