@@ -6,7 +6,9 @@
 # --- Required options --- #
 
 # Name of website
-title: Chunli JIANG
+title: Zachary Chunli Jiang
+url: "https://zachjiang.github.io"
+baseurl: ""
 
 # Your name to show in the footer
 author: Chunli Jiang
@@ -14,7 +16,9 @@ author: Chunli Jiang
 # --- List of links in the navigation bar --- #
 
 navbar-links:
-  About Me: "aboutme"
+  Selected work: "/#work"
+  Experience: "/#experience"
+  Visitors: "/#visitors"
 #  Resources:
 #    - Beautiful Jekyll: "https://beautifuljekyll.com"
 #    - Learn markdown: "https://www.markdowntutorial.com/"
